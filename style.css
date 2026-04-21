@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("assets/ogMs_bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* ====================== LOGO + 搜索框 ====================== */
+.logo-img {
+    height: 100px;
+}
+
+/* 搜索框 */
+.search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: #fff;
+    z-index: 999;
+    pointer-events: none;
+}
+.search-input {
+    max-width: 380px !important; 
+    width: 100% !important;
+    border-radius: 50px !important;
+    background: rgba(2, 2, 2, 0.47) !important;
+    border: 1px solid rgba(2, 2, 2, 0.47) !important;
+    padding-left: 35px !important;
+    color: #fff !important;
+}
+.search-input::placeholder {
+    color: #eee !important;
+}
+.logo-search {
+    padding: 15px 0;
+}
+
+/* ====================== 导航栏 ====================== */
+.navbar-dark .nav-link {
+    color: #fff !important;
+    padding: 14px 0 !important;
+    text-align: center;
+    line-height: 1;
+}
+.navbar-dark .nav-item {
+    flex: 1;
+    text-align: center;
+    position: relative;
+}
+.navbar-dark .nav-link:hover{
+    background-color:#F7941E !important;
+    color: #fff !important;
+}
+.navbar {
+    background-color: #231F20 !important;
+    padding: 0;
+}
+.nav-link {
+    color: #fff !important;
+    padding: 14px 0 !important;
+    text-align: center;
+}
+.nav-link:hover {
+    background-color: #F7941E !important;
+    color: #fff !important;
+}
+
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.dropdown:hover > .dropdown-menu {
+    display: block !important;
+}
+.dropend:hover > .dropdown-menu {
+    display: block !important;
+}
+
+/* 下拉菜单样式 */
+.dropdown-menu {
+    background-color: #231F20 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    position: absolute;
+}
+
+/* 下拉项样式 */
+.dropdown-item {
+    color: #fff !important;
+    padding: 12px 0 !important;
+    text-align: center !important;
+    position: relative !important;
+}
+.dropdown-item:hover {
+    background-color: #F7941E !important;
+    color: #fff !important;
+}
+
+.dropend .dropdown-menu {
+    left: 100% !important;
+    top: 0 !important;
+    margin: 0 !important;
+}
+
+/* ====================== 轮播 ====================== */
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: transparent;
+    border: 2px solid #fff;
+    opacity: 0.8;
+    margin: 0 6px;
+}
+.carousel-indicators .active {
+    background: #fff;
+    transform: scale(1.2);
+    opacity: 1;
+}
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-size: 20px;
+    filter: invert(1);
+}
+
+/* ====================== 三个内容板块 ====================== */
+.three-box{
+    background: rgba(20, 20, 20, 0.521);
+    min-height: 500px; 
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    border-radius: 4px;
+    padding: 25px;
+    gap: 8px;
+}
+
+.three-box h4 {
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.three-box p {
+  margin-bottom: 16px !important;
+  line-height: 1.2; 
+  font-size: 15px;
+}
+
+/* ====================== 按钮 ====================== */
+.blue-round-btn {
+    display: block;
+    width: fit-content;
+    background-color: #2E6CA3;
+    color: #fff;
+    border: none;
+    padding: 8px 28px;
+    border-radius: 50px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 6px;
+    box-shadow: 0 3px 0 #1a357a;
+}
+
+/* ====================== 板块内图片 ====================== */
+.box-images {
+  width: 100%;
+  margin-top: 8px;
+}
+.box-images img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border: 5px solid #fff;
+}
+
+/* 整体 Footer */
+.site-footer {
+  width: 100%;
+  background-color: #F7941E;
+  box-shadow: inset 12px 17px 12px rgba(0, 0, 0, 0.65);
+  padding: 30px 0;
+  color: #000;
+}
+
+/* 左上4列标题样式 */
+.footer-top-4col h6 {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.footer-top-4col p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* 右侧：卡通+气泡 */
+.chat-bubble-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+}
+/* 对话气泡 */
+.bubble {
+  background: #fff;
+  padding: 12px 18px;
+  border-radius: 18px;
+  position: relative;
+  font-size: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+/* 气泡小三角  */
+.bubble::after {
+  content: '';
+  position: absolute;
+  right: -30px;
+  top: 60%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 30px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 50px solid #fff;
+}
+/* 卡通图片 */
+.cartoon-img {
+  max-width: 200px;
+  height: auto;
+}
